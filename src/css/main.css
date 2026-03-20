@@ -412,6 +412,29 @@ th {
     margin: 0 0 5px;
 }
 
+/* AI score badges */
+.ai-score {
+    display: inline-block;
+    font-size: 0.75em;
+    font-weight: bold;
+    min-width: 4em;
+    text-align: right;
+    padding: 0 0.3em;
+    color: #888;
+}
+.ai-score-best {
+    color: #2a2 !important;
+}
+.ai-score-good {
+    color: #6a6;
+}
+.ai-score-bad {
+    color: #c84;
+}
+.ai-score-immune {
+    color: #c44;
+}
+
 /* pokemon info */
 .poke-info label {
     display: inline-block;

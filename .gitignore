@@ -13,3 +13,5 @@ npm-debug.log
 *.bat
 *.sh
 src/img/*/
+
+.claude/

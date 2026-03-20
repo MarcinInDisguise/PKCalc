@@ -119,6 +119,7 @@ function performCalculations() {
 	$("#resultHeaderR").text(p2.name + "'s Moves (select one to show detailed results)");
 	applyIconColors();
 	calcExpDropped();
+	displayAIScores(calculateAIScores(damageResults, p2, p1, p2field));
 }
 
 $(".result-move").change(function () {
