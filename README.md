@@ -1,4 +1,4 @@
-# Pokémon Platinum Kaizo Damage Calculator
+# [FORK] Pokémon Platinum Kaizo Damage Calculator
 
 This is the official damage calculator for Pokémon Platinum Kaizo, it includes the sets of all trainers in the game, in addition to a Dex with information about the Pokémon, moves, locations, etc., and automatic encounter tracking.
 
